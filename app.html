@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mata cavalo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jogo.js"></script>
+</head>
+<body onresize="ajustaTamanhoPalcoJogo();">
+
+    <div class="painel">
+        <div class="vidas">
+            <img src="https://media.istockphoto.com/id/936563406/pt/vetorial/heart-shape.jpg?s=612x612&w=0&k=20&c=WJwxJlSftmWn7UaKAtemfSk-YDctzlKuM4NWLHJrl7M=" id="v1">
+            <img src="https://media.istockphoto.com/id/936563406/pt/vetorial/heart-shape.jpg?s=612x612&w=0&k=20&c=WJwxJlSftmWn7UaKAtemfSk-YDctzlKuM4NWLHJrl7M=" id="v2">
+            <img src="https://media.istockphoto.com/id/936563406/pt/vetorial/heart-shape.jpg?s=612x612&w=0&k=20&c=WJwxJlSftmWn7UaKAtemfSk-YDctzlKuM4NWLHJrl7M=" id="v3">
+        </div>
+        <div class="cronometro">
+            Tempo restante: <span id="cronometro"></span>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('cronometro').innerHTML = tempo;
+        setInterval(function() {
+            posicaoRandomica();
+        }, 1400);
+    </script>
+</body>
+</html>

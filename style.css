@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    cursor: url(../imagens/arma.png) 30 30, auto;
+}
+
+body {
+    background-image: url('../imagens/bgh.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.mroxo1 {
+    width: 90px;
+    height: auto;
+}
+
+.mroxo2 {
+    width: 110px;
+    height: auto;
+}
+
+.mroxo3 {
+    width: 150px;
+    height: auto;
+}
+
+.ladoA {
+    transform: scaleX(1);
+}
+
+.ladoB {
+    transform: scaleX(-1);
+}
+
+.painel {
+    position: absolute;
+    width: 190px;
+    padding: 10px;
+    left: 0;
+    bottom: 0px;
+    border-top: solid white;
+    background-color: white;
+    opacity: 0.7;
+}
+
+.vidas {
+    float: left;
+}
+
+.cronometro {
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#selecionar {
+    width: 150px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+#v1,
+#v2,
+#v3 {
+    width: 40px;
+    height: auto;
+}
+
